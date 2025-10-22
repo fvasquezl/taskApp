@@ -1,0 +1,22 @@
+# FastAPI Task Management System - Development Dependencies
+# Includes all production dependencies plus development tools
+
+# Production dependencies
+-r requirements.txt
+
+# Testing
+pytest==8.3.4
+pytest-asyncio==0.24.0
+pytest-cov==7.0.0
+httpx==0.28.1
+faker==34.0.0
+
+# Code Quality
+black==24.10.0
+isort==7.0.0
+flake8==7.1.1
+mypy==1.14.1
+
+# Development Tools
+ipython==8.31.0
+ipdb==0.13.13
